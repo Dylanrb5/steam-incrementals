@@ -1,7 +1,7 @@
 # What predicts success for incremental / idle games on Steam?
 
 I noticed a wave of 3D incrementals on Steam recently, all of them very popular with lots of sales. Some are genuinely well made and well designed, but some are just low-effort cash grabs (and thus also extremely profitable? But I would never do such a thing, if I were to hypothetically make an incremental game). 
-For no particular reason, I was curious to see if there were any gaps in themes or concepts that haven't been done as much but are received well (and also themes that are saturated) and if there was anything in these games that is a good predictor of success (aka more Steam reviews). I was also specifically wondering if there was any lack of funny incrementals or surreal ones.
+For no particular reason, I was curious to see if there were any gaps in themes or concepts that haven't been done as much but are well received (and also themes that are saturated) and if there was anything in these games that is a good predictor of success (aka more Steam reviews). I was also specifically wondering if there was any lack of funny incrementals or surreal ones.
 
 -
 -
