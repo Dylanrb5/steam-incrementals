@@ -1,16 +1,16 @@
 # Deep dive: 3D incremental games released in 2026
 
-*Same snapshot as [report.md](report.md) (15 December 2026). Rerun with `python -m steaminc deepdive-3d`.
-Outputs are in [output/deepdive_3d/](output/deepdive_3d/).*
+*Same snapshot as [report.md](report.md). Rerun with `python -m steaminc deepdive-3d`.
+Outputs are in [output/deepdive_3d/](output/deepdive_3d/). Updated 16 December 2026 after Playrooms was relabeled from "not an incremental" to core (and Potato Please from partial to core).*
 
 ## The short version
 
 * **3D is a late-2026 breakout story, not a general advantage.**
   * In the first three quarters of 2026, 3D games did slightly *worse* than other art styles released in the same quarter.
-  * In Q4 (October–December) 3D games were about 3× as likely to reach 500 reviews: 6.7% vs 2.3%.
-  * **10 of the 14 breakouts released in Q4 are 3D**, even though 3D is only about 20% of Q4 releases.
+  * In Q4 (October–December) 3D games were about 3× as likely to reach 500 reviews: 7.0% vs 2.3%.
+  * **11 of the 15 breakouts released in Q4 are 3D**, even though 3D is only about 20% of Q4 releases.
 * **3D raises the ceiling, not the floor.** Across 2026, 3D games are no more likely than others to reach 50 reviews.
-  But they are about 1.6× as likely to reach 500 and about 3× as likely to reach 2,000 as games released in the same month.
+  But they are about 1.7× as likely to reach 500 and more than 3× as likely to reach 2,000 as games released in the same month.
 * **The winning recipe is narrow.** The 2026 3D hits are almost all:
   * paid, **$5–$10**
   * **humorous or dark** in tone
@@ -24,9 +24,9 @@ Outputs are in [output/deepdive_3d/](output/deepdive_3d/).*
 
 ## Data
 
-* **Games covered:** 1,149 hand-labeled incremental games (core or partial fit) released in 2026. They represent about 3,170 games.
-* **3D games:** 185 of those are labeled **3D art**, representing about 520 games.
-  * Every 3D game with 50+ reviews is included (99 games).
+* **Games covered:** 1,150 hand-labeled incremental games (core or partial fit) released in 2026. They represent about 3,170 games.
+* **3D games:** 186 of those are labeled **3D art**, representing about 520 games.
+  * Every 3D game with 50+ reviews is included (100 games).
   * The rest are a random sample of 3D games under 50 reviews, weighted up the same way as in the main report.
 * **No new data was collected.** Everything comes from the existing snapshot and labels.
 
@@ -43,19 +43,19 @@ Here every game is compared only with **games released in the same month**. A th
 
 | Outcome | 3D obs ÷ expected (95% CI) | Reading |
 |---|---|---|
-| 50+ reviews | 1.00 (0.76–1.28) | No difference at the low bar |
-| 500+ reviews (hit) | 1.62 (0.98–2.48) | Probably better; the interval just touches 1 |
-| 2,000+ reviews (breakout) | **3.12 (1.33–6.14)** | Clearly better |
+| 50+ reviews | 1.01 (0.78–1.28) | No difference at the low bar |
+| 500+ reviews (hit) | 1.67 (0.98–2.48) | Probably better; the interval just touches 1 |
+| 2,000+ reviews (breakout) | **3.36 (1.44–6.33)** | Clearly better |
 
 **Regression adjustment.** Release-month fixed effects plus price band, demo, languages, core fit, item-farm flag and tone, with HC1 robust intervals.
 
 | Measure | 3D effect (95% CI) |
 |---|---|
-| Reviews | **1.35× (1.01–1.81)** |
+| Reviews | **1.36× (1.02–1.83)** |
 | Odds of reaching 50 reviews | 1.1 (0.8–1.6), no difference |
-| Odds of a hit | **1.9 (1.1–3.3)** |
+| Odds of a hit | **2.0 (1.2–3.4)** |
 
-Without controls the review effect is 1.21× (0.89–1.65). That is because 3D games skew toward the under-$5 band, which drags them down.
+Without controls the review effect is 1.22× (0.89–1.67). That is because 3D games skew toward the under-$5 band, which drags them down.
 
 ### 2. Timing: the effect is concentrated in Q4
 
@@ -64,7 +64,7 @@ Without controls the review effect is 1.21× (0.89–1.65). That is because 3D g
 | Q1 | 4.8% (2) | 6.1% (19) | 1 | 7 |
 | Q2 | 6.1% (3) | 7.4% (32) | 1 | 7 |
 | Q3 | 3.8% (5) | 4.6% (34) | 1 | 9 |
-| **Q4** | **6.7% (20)** | **2.3% (27)** | **10** | **4** |
+| **Q4** | **7.0% (21)** | **2.3% (27)** | **11** | **4** |
 
 Q1–Q3 differences are within noise. Q4's is not.
 
@@ -87,14 +87,14 @@ Every 3D game with 50+ reviews is labeled, so this list is complete. Full list: 
 | CRACK | Oct | 4,236 | $7.99 | sci-fi/space | humorous |
 | Deskrawl: Idle ARPG | Sep | 4,226 | $6.99 | fantasy | dark |
 | No Asteroids | Nov | 4,211 | $7.99 | sci-fi/space | humorous |
-| Scale the Depths | May | 2,675 | $9.99 | nature/animals | humorous |
+| Playrooms | Nov | 3,312 | $6.99 | horror/occult | surreal |
 
 **Traits among 2026 3D games.** These are descriptive, and many groups are small. See [within_3d_traits.csv](output/deepdive_3d/within_3d_traits.csv).
 
 | Trait | Group | Labeled games | Hit rate | Hits |
 |---|---|---|---|---|
 | Price | under $5 | 84 | 1.7% | 5 |
-| | **$5–$9.99** | 78 | **11.7%** | **20** |
+| | **$5–$9.99** | 79 | **12.2%** | **21** |
 | | $10–$19.99 | 9 | 9.7% | 2 |
 | | free | 13 | 12.2% | 3 |
 | Tone | humorous | 66 | 8.8% | 15 |
@@ -105,14 +105,14 @@ Every 3D game with 50+ reviews is labeled, so this list is complete. Full list: 
 | | fantasy | 22 | 7.7% | 5 |
 | | everyday life | 39 | 5.5% | 6 |
 | | nature/animals | 31 | 5.4% | 5 |
-| Fit | core | 133 | 6.7% | 26 |
-| | partial | 52 | 3.0% | 4 |
-| Demo | has demo | 74 | 5.9% | 13 |
+| Fit | core | 135 | 7.2% | 28 |
+| | partial | 51 | 2.3% | 3 |
+| Demo | has demo | 75 | 6.3% | 14 |
 | | no demo | 111 | 5.7% | 17 |
 
 **Patterns.**
 * Within 3D, the $5–$10 band is where the hits are. Under-$5 3D games almost never break through.
-* At $5–$10, 3D beats other art styles: 11.7% vs 8.4% hit rate.
+* At $5–$10, 3D beats other art styles: 12.2% vs 8.4% hit rate.
 * Humorous and dark tones carry most of the hits. Cozy and neutral 3D games rarely hit.
 * That tone pattern matches the main report, where a "neutral" tone underperformed. In the 2026 model, humorous, dark and earnest tones all credibly beat neutral on reviews.
 * A demo made no visible difference among 3D games, unlike the genre-wide result.
@@ -130,7 +130,7 @@ Every 3D game with 50+ reviews is labeled, so this list is complete. Full list: 
   * Same-month comparison handles most of this, but not all.
   * If 3D games collect reviews faster or slower early on than other games, Q4 ratios could shift as both groups age.
 * **Small numbers.**
-  * The Q4 result rests on 20 3D hits and 10 breakouts.
+  * The Q4 result rests on 21 3D hits and 11 breakouts.
   * Several breakouts came within weeks of one another, which suggests a shared cause (a trend or creator coverage) rather than 3D art as such.
 * **One snapshot.** There are no review time series, so how fast reviews arrived can't be compared.
 * **"3D" is a hand label of the dominant visual style** ([codebook](docs/codebook.md)). The Steam-tag check agrees with the label on about 90% of labeled 2026 games and shows the same pattern.

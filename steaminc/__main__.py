@@ -11,6 +11,7 @@
     python -m steaminc analyze                   # Phase 3: tables, charts, results.json in output/
     python -m steaminc deepdive-3d               # 3D incrementals released in 2026 -> output/deepdive_3d/
     python -m steaminc mechanics                 # store-page mechanics + achievement completion for 2026 3D games
+    python -m steaminc matrix                    # feature / upgrade matrices for 14 popular 3D games (hand codes)
 """
 import argparse
 import logging
@@ -23,7 +24,7 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
     parser = argparse.ArgumentParser(prog="steaminc")
     parser.add_argument("command", choices=["applist", "details", "build", "summary", "collect",
-                                            "features", "label-batch", "label-check", "analyze", "deepdive-3d", "mechanics"])
+                                            "features", "label-batch", "label-check", "analyze", "deepdive-3d", "mechanics", "matrix"])
     parser.add_argument("--endpoints", nargs="+", help="details: only fetch these endpoints")
     parser.add_argument("--size", type=int, default=25, help="label-batch: games per batch")
     args = parser.parse_args()
@@ -58,6 +59,9 @@ def main() -> None:
     if args.command == "mechanics":
         from .mechanics import run_mechanics
         run_mechanics()
+    if args.command == "matrix":
+        from .mechanics_matrix import run_matrix
+        run_matrix()
     if args.command == "deepdive-3d":
         from .deepdive_3d import run_deepdive_3d
         run_deepdive_3d()

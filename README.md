@@ -1,7 +1,7 @@
 # What predicts success for incremental / idle games on Steam?
 
 I noticed a wave of 3D incrementals on Steam recently, all of them very popular with lots of sales. Some are genuinely well made and well designed, but some are just low-effort cash grabs (and thus also extremely profitable? But I would never do such a thing, if I were to hypothetically make an incremental game). 
-For no particular reason, I was curious to see if there were any gaps in themes or concepts that haven't been done as much but are received well (and also themes that are saturated) and if there was anything in these games that is a good predictor for success.
+For no particular reason, I was curious to see if there were any gaps in themes or concepts that haven't been done as much but are received well (and also themes that are saturated) and if there was anything in these games that is a good predictor of success (aka more Steam reviews). I was also specifically wondering if there was any lack of funny incrementals or surreal ones.
 
 -
 -
@@ -15,9 +15,10 @@ Tools: Python (requests, pandas, statsmodels, matplotlib) and SQLite. No paid AP
 
 > **Results** (snapshot 2026-12-15):
 >
-> * **[report.md](report.md):** the whole genre. Price, a demo and localization predict success far more than theme does. A distinct tone beats none, but humor isn't undersupplied.
-> * **[report_3d_2026.md](report_3d_2026.md):** 3D games released in 2026. Their edge is almost entirely an October–December wave of paid ($5–$10), funny or dark games, which produced 10 of Q4's 14 breakouts.
-> * **[report_3d_mechanics.md](report_3d_mechanics.md):** what those 3D games are made of. The winners mostly share one recipe: clear a finite pile with an escalating tool ladder. Polish and co-op go with sales; the number of systems doesn't.
+> * **[report.md](report.md):** the whole genre. Price, a demo and localization predict success far more than theme does. Having a distinct tone is better than having none, but humor isn't undersupplied.
+> * **[report_3d_2026.md](report_3d_2026.md):** 3D games released in 2026. Their edge is almost entirely an October–December wave of paid ($5–$10), funny or dark games, which produced 11 of Q4's 15 breakouts.
+> * **[report_3d_mechanics.md](report_3d_mechanics.md):** shows what those 3D games are made of. The winners mostly share one recipe: clear a finite pile with an escalating tool ladder. Hand codes for all 186 games show the pile and co-op are what matter (the tool ladder and automation add nothing on top), though both overlap with polish. The number of systems doesn't matter.
+> * **[report_3d_game_loops.md](report_3d_game_loops.md):** full loops and upgrade lists for 14 popular 3D incrementals, from wikis and guides. All of them share one backbone (pile, carry, sink, upgrade, automate); feature matrices show what differs. A random comparison set of 20 low-review games of the same format shows the hits are not clearly more complex once both sets come from the same kind of source. The one lead is a visible tool ladder (86% of hits vs 35%).
 
 ## Rerun from scratch
 
@@ -48,6 +49,7 @@ Phase 3 (analysis; about 1 minute):
 python -m steaminc analyze       # tables -> output/*.csv, charts -> output/figures/, numbers -> output/results.json
 python -m steaminc deepdive-3d   # 3D games released in 2026 -> output/deepdive_3d/ (see report_3d_2026.md)
 python -m steaminc mechanics     # store-page mechanics + achievement completion for those games (see report_3d_mechanics.md)
+python -m steaminc matrix        # feature / upgrade matrices from hand codes in labels/ (see report_3d_game_loops.md)
 ```
 
 `report.md` is written by hand from those outputs. Rerunning `analyze` regenerates every number and chart it cites. Bootstraps and CV folds use fixed seeds, so reruns are identical.
@@ -86,7 +88,7 @@ responses trigger exponential backoff (15 s doubling, up to 10 min).
   For most games that summary counts reviews from Steam purchasers only, not key activations,
   unless the developer opted in (`reviews_count_all_purchases`). Percent positive is a whole number.
   It is cross-checked against SteamSpy's positive+negative counts in the summary.
-* **Tags come from `GetItems` instead of from SteamSpy** SteamSpy has stopped updating newer games:
+* **Tags come from `GetItems` instead of SteamSpy** SteamSpy has stopped updating newer games:
   83% of 2025–26 releases have no SteamSpy tags (Bongo Cat, with 119k reviews, shows no tags
   and "0–20k owners"). Steam's own tag weights exist for every game and rank tags the same way
   as SteamSpy votes, at about 1.25× the scale. Features use each tag's share of a game's total weight, so the scale doesn't matter.
@@ -134,11 +136,13 @@ steaminc/
   analysis.py   Phase 3: grid, opportunity score, regressions, humor/surreal test, charts
   deepdive_3d.py  3D games released in 2026, compared within release month
   mechanics.py  store-page mechanic flags and achievement completion for 2026 3D games
+  mechanics_matrix.py  feature / upgrade-parameter matrices for 14 researched 3D games, plus a 20-game low-review comparison
 docs/codebook.md  label definitions and sampling design
-labels/         hand labels (labels.csv) and contact sheets
+labels/         hand labels (labels.csv), contact sheets, 3D mechanics hand codes
 data/           raw cache, SQLite, logs (git-ignored)
 output/         figures and CSV exports (3D deep dives in output/deepdive_3d/)
 report.md       findings, charts and caveats
 report_3d_2026.md       3D games released in 2026
 report_3d_mechanics.md  mechanics of the top 2026 3D games, and complexity vs sales
+report_3d_game_loops.md game loops, upgrade lists and feature matrices for 14 3D games, vs 20 low-review games
 ```

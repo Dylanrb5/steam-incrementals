@@ -7,8 +7,8 @@
       "partial": 0.118
     },
     "est_tagged_games": 9955,
-    "n_genre_labeled": 2387,
-    "est_genre_games": 5481,
+    "n_genre_labeled": 2388,
+    "est_genre_games": 5482,
     "n_model": 1533,
     "est_model_games": 3053,
     "model_rates": {
@@ -38,9 +38,9 @@
       "2023.0": 278,
       "2024.0": 547,
       "2025.0": 871,
-      "2026.0": 3167
+      "2026.0": 3168
     },
-    "top30_share_of_reviews": 0.484
+    "top30_share_of_reviews": 0.483
   },
   "opportunity": {
     "prior_theme_tone": {
@@ -64,7 +64,7 @@
       "prior_strength_games": 369.0,
       "overall_rate": 0.1166
     },
-    "rank_agreement_hit_vs_50plus_spearman": 0.937,
+    "rank_agreement_hit_vs_50plus_spearman": 0.936,
     "top_cells": [
       {
         "theme": "nature_animals",
@@ -122,17 +122,6 @@
         "trails_average_90": false
       },
       {
-        "theme": "horror_occult",
-        "tone": "surreal",
-        "n_labeled": 5,
-        "post_rate": 0.126,
-        "lift": 1.082,
-        "recent_share": 0.003,
-        "opportunity": 1.992,
-        "beats_average_90": false,
-        "trails_average_90": false
-      },
-      {
         "theme": "internet_meme",
         "tone": "neutral",
         "n_labeled": 11,
@@ -140,6 +129,17 @@
         "lift": 0.987,
         "recent_share": 0.002,
         "opportunity": 1.975,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "horror_occult",
+        "tone": "surreal",
+        "n_labeled": 5,
+        "post_rate": 0.126,
+        "lift": 1.082,
+        "recent_share": 0.004,
+        "opportunity": 1.923,
         "beats_average_90": false,
         "trails_average_90": false
       },
@@ -239,7 +239,7 @@
         "post_rate": 0.127,
         "lift": 1.085,
         "recent_share": 0.028,
-        "opportunity": 1.669,
+        "opportunity": 1.662,
         "beats_average_90": false,
         "trails_average_90": false
       },
@@ -792,8 +792,8 @@
         "hit_lift_hi": 1.3897,
         "lift_50plus_hi": 1.2229,
         "n_labeled": 470,
-        "share_recent_releases": 0.2583,
-        "share_all_releases": 0.2828
+        "share_recent_releases": 0.2582,
+        "share_all_releases": 0.2827
       },
       "surreal": {
         "share_games": 0.0369,
@@ -815,8 +815,8 @@
         "hit_lift_hi": 1.8816,
         "lift_50plus_hi": 1.5357,
         "n_labeled": 58,
-        "share_recent_releases": 0.0368,
-        "share_all_releases": 0.0349
+        "share_recent_releases": 0.0371,
+        "share_all_releases": 0.035
       },
       "cozy": {
         "share_games": 0.224,
@@ -839,7 +839,7 @@
         "lift_50plus_hi": 1.1321,
         "n_labeled": 341,
         "share_recent_releases": 0.2657,
-        "share_all_releases": 0.2374
+        "share_all_releases": 0.2373
       },
       "dark": {
         "share_games": 0.0492,
@@ -884,7 +884,7 @@
         "hit_lift_hi": 1.5266,
         "lift_50plus_hi": 1.3436,
         "n_labeled": 138,
-        "share_recent_releases": 0.0976,
+        "share_recent_releases": 0.0975,
         "share_all_releases": 0.0953
       },
       "neutral": {
@@ -908,7 +908,7 @@
         "lift_50plus_hi": 0.9743,
         "n_labeled": 446,
         "share_recent_releases": 0.2683,
-        "share_all_releases": 0.2844
+        "share_all_releases": 0.2843
       }
     },
     "regression_adjusted": {

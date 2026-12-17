@@ -1,0 +1,33 @@
+group,column,label,n_yes,n_no,n_unclear,median_reviews_yes,median_reviews_no
+Source,finite_pile,Finite pile,10,3,1,4223.5,5155.0
+Source,renewable_source,Renewable source,3,10,1,5155.0,4223.5
+Source,terrain_harvest,Terrain harvest,3,11,0,4236.0,3312.0
+Source,completion_counter,Countdown counter,8,4,2,3761.5,4695.5
+Conversion,multi_step_chain,Multi-step chain,8,6,0,3854.5,4223.5
+Conversion,value_processing,Value-add path,9,2,3,5034.0,3774.0
+Player,tool_ladder,Tool ladder,12,2,0,3761.5,7971.5
+Player,active_abilities,Active abilities,7,6,1,4211.0,4635.0
+Automation,worker_units,Worker bots,9,5,0,4236.0,2675.0
+Automation,specialized_roles,Specialised roles,4,9,1,3158.5,5034.0
+Automation,producer_units,Producer units,1,13,0,9921.0,4211.0
+Automation,fixed_machines,Fixed machines,8,6,0,5094.5,2993.5
+Automation,built_logistics,Player-built logistics,3,11,0,5155.0,4211.0
+Pressure,leash,Leash,4,10,0,3761.5,4635.0
+Pressure,session_timer,Shift timer,5,9,0,4236.0,2675.0
+Pressure,failure_penalty,Failure penalty,4,10,0,4223.5,3854.5
+Pressure,hazards,Hazards,5,9,0,4211.0,5155.0
+Pressure,directed_objectives,Work orders,3,11,0,4236.0,3312.0
+Progression,spatial_gates,Spatial gates,9,4,1,3312.0,5588.5
+Progression,material_layers,Material layers,6,6,2,4223.5,5094.5
+Progression,skill_tree,Skill tree,7,7,0,6022.0,3312.0
+Progression,multi_currency,2+ currencies,6,7,1,5588.5,3312.0
+Progression,milestone_bonuses,Milestone bonuses,3,11,0,3312.0,4236.0
+Progression,prestige,Prestige / NG+,5,9,0,5155.0,3312.0
+Content,bonus_relics,Bonus relics,3,11,0,6022.0,4211.0
+Content,collectibles,Collectibles,12,1,1,4223.5,5155.0
+Content,puzzles,Puzzles,5,9,0,4236.0,4211.0
+Content,authored_ending,Authored ending,9,2,3,4236.0,10690.5
+Content,multiple_endings,Multiple endings,3,11,0,5034.0,3312.0
+Modes,coop,Online co-op,6,8,0,5129.0,2993.5
+Modes,difficulty_modes,Difficulty modes,4,10,0,4223.5,3915.0
+Modes,leaderboard,Leaderboard,2,12,0,4344.5,4223.5

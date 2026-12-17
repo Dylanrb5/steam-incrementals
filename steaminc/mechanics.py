@@ -15,6 +15,9 @@ Mechanic flags are keyword matches on the store description: they record what th
 for completion time and upgrade-quality complaints) are unavailable: store/appreviews has
 redirected to the store homepage since 2026-12-14.
 
+Outputs: per-game table, feature prevalence by review group, one-at-a-time review models,
+a joint model (polish vs complexity) and the advertised-systems vs rating correlation.
+
     python -m steaminc mechanics
 """
 from __future__ import annotations
@@ -23,6 +26,7 @@ import html
 import json
 import re
 import warnings
+from pathlib import Path
 
 import matplotlib
 
@@ -44,7 +48,7 @@ FLAGS = {
     "skill_tree": r"skill[- ]?tree|talent tree|tech tree|upgrade tree|research tree",
     "prestige": r"prestige|rebirth|reincarnat|ascen(d|sion)|new game\+|reset (your|for|to)|soft reset",
     "automation": r"automat|drone|robot|worker|minion|helper|employee|auto[- ]?(collect|click|mine|sell)|turret|idle while",
-    "coop_text": r"co-?op|multiplayer|with friends|play together",
+    "coop_text": r"\bco-?op|multiplayer|with friends|play together",  # \b: not "scoop"
     "collectibles": r"collectib|secret|hidden|easter egg|relic|artifact",
     "finite_ending": r"\bending\b|final boss|the end\b|finale|beat the game|complete the game|credits|escape|what'?s behind|\bfinish\b",
     "zones": r"\b(levels?|zones?|biomes?|areas?|worlds?|floors?|planets?|islands?|layers?|depths?)\b",
@@ -56,6 +60,10 @@ FLAGS = {
     "humor_text": r"funny|hilarious|absurd|silly|ridiculous|stupid|chaos|chaotic",
     "short_promise": r"short|bite-?sized|an? (afternoon|evening)|couple of hours|few hours",
     "content_volume": r"hours of|endless|infinite|forever|never[- ]ending|hundreds of",
+    # A single finite thing to clear (a pile, a vault, a Moon). Rough: catches about two-thirds
+    # of the hand-coded "pile" games in the top 30.
+    "finite_target": r"exactly|every last|finite|one million|a billion|pile|mountain|haystack|vault|clean (it|up|the)"
+                     r"|clear (the|every|it)|the whole \w+|covered in|all \d[\d,]* ",
 }
 NUM_UPGRADES = re.compile(r"(\d[\d,]*)\+?\s*(?:different |unique |powerful |meaningful )?(?:upgrades|skills|perks|nodes|abilities|proficienc)", re.I)
 NUM_HOURS = re.compile(r"(\d+)\s*(?:-|–|to)?\s*(\d+)?\+?\s*hours?", re.I)
@@ -142,9 +150,108 @@ def build_table() -> pd.DataFrame:
 
 FEATURES = ["skill_tree", "prestige", "automation", "coop", "collectibles", "finite_ending", "zones", "physics",
             "first_person", "tools", "boss_or_combat", "story", "humor_text", "short_promise", "content_volume",
-            "controller", "cloud", "has_dlc", "has_demo"]
+            "finite_target", "controller", "cloud", "has_dlc", "has_demo"]
+# Pre-chosen feature combinations (chosen from earlier findings before looking at the data;
+# not a search over all pairs). Each is tested as an interaction in the month+price model.
+# Hand codes for the four combination features, all 186 games, read blind to reviews and
+# names from store text. Stricter than the keyword flags: a tool ladder needs named tools
+# that replace each other, a finite target is a countable stock or area the game is about
+# clearing or filling, automation is helpers or machines doing the main work, co-op as
+# Steam lists it.
+HAND_CODES = Path(__file__).resolve().parent.parent / "labels" / "mechanics_3d_combo_handcodes.csv"
+COMBOS = [("finite_target", "tools"), ("coop", "finite_target"), ("automation", "finite_target")]
+# Joint model: polish and reach signals against complexity signals, all at once.
+JOINT = ["coop", "controller", "n_mechanic_flags", "prestige", "skill_tree", "automation", "finite_target"]
 NUMERIC = ["desc_words", "stated_upgrades", "n_mechanic_flags", "n_achievements", "ach_median_pct", "ach_rarest_pct",
            "ach_share_under_10", "ach_end_pct", "n_screenshots", "n_trailers", "pct_positive", "price_usd", "n_languages"]
+
+
+def _controls(t: pd.DataFrame) -> pd.DataFrame:
+    """Release-month and price-band dummies shared by every review model."""
+    base = pd.get_dummies(t["month"].astype(int), prefix="m", drop_first=True, dtype=float)
+    for lvl in ["free", "5_to_10", "10_to_20", "20_plus"]:
+        base[f"price_{lvl}"] = (t["price_band"] == lvl).astype(float)
+    return base
+
+
+def joint_model(t: pd.DataFrame) -> pd.DataFrame:
+    """All JOINT features in one month- and price-adjusted model, to see which survive together."""
+    X = sm.add_constant(_controls(t).join(t[JOINT].astype(float)))
+    X = X.loc[:, X.std() > 0].assign(const=1.0)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        res = sm.WLS(t["log_reviews"], X, weights=t["weight"]).fit(cov_type="HC1")
+    ci = res.conf_int()
+    return pd.DataFrame({"feature": JOINT, "review_multiplier": np.exp(res.params[JOINT]).values,
+                         "lo": np.exp(ci.loc[JOINT, 0]).values, "hi": np.exp(ci.loc[JOINT, 1]).values,
+                         "p": res.pvalues[JOINT].values, "n": int(res.nobs)})
+
+
+def with_hand_codes(t: pd.DataFrame) -> pd.DataFrame:
+    """The table with finite_target, tools, automation and coop replaced by the hand codes."""
+    h = pd.read_csv(HAND_CODES).rename(columns={"tool_ladder": "tools"}).drop(columns="name")
+    out = t.drop(columns=["finite_target", "tools", "automation", "coop"]).merge(h, on="appid", how="left")
+    assert out[["finite_target", "tools", "automation", "coop"]].notna().all().all(), "hand codes missing for some games"
+    return out
+
+
+def singles(t: pd.DataFrame, feats=("finite_target", "tools", "automation", "coop")) -> pd.DataFrame:
+    """Each feature alone, same month+price model: reviews multiplier and 95% CI."""
+    base = _controls(t)
+    rows = []
+    for f in feats:
+        X = sm.add_constant(base.join(t[f].astype(float).rename("f")))
+        X = X.loc[:, X.std() > 0].assign(const=1.0)
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            res = sm.WLS(t["log_reviews"], X, weights=t["weight"]).fit(cov_type="HC1")
+        lo, hi = np.exp(res.conf_int().loc["f"])
+        rows.append({"feature": f, "share": wmean(t[f].astype(float), t["weight"]), "mult": np.exp(res.params["f"]),
+                     "lo": lo, "hi": hi, "p": res.pvalues["f"]})
+    return pd.DataFrame(rows)
+
+
+def combos(t: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """For each pair (a, b): log reviews ~ a + b + a*b + month + price band (WLS, HC1).
+
+    The interaction multiplier is how much more (or less) the pair gives than the two
+    features' separate effects multiplied together; 1.0 means they simply add up.
+    Also returns the 2x2 cells: games, games with 500+ reviews, weighted median reviews."""
+    base = _controls(t)
+    models, cells = [], []
+    for a, b in COMBOS:
+        x = pd.DataFrame({"a": t[a].astype(float), "b": t[b].astype(float)})
+        x["ab"] = x["a"] * x["b"]
+        X = sm.add_constant(base.join(x))
+        X = X.loc[:, X.std() > 0].assign(const=1.0)
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            res = sm.WLS(t["log_reviews"], X, weights=t["weight"]).fit(cov_type="HC1")
+        ci = res.conf_int()
+        row = {"combo": f"{a} x {b}", "n": int(res.nobs)}
+        for term, label in (("a", a), ("b", b), ("ab", "interaction")):
+            row[f"{label}_mult"] = np.exp(res.params[term])
+            row[f"{label}_lo"], row[f"{label}_hi"] = np.exp(ci.loc[term, 0]), np.exp(ci.loc[term, 1])
+            row[f"{label}_p"] = res.pvalues[term]
+        # Both features vs neither, adding up all three terms.
+        both = res.params[["a", "b", "ab"]].sum()
+        var = res.cov_params().loc[["a", "b", "ab"], ["a", "b", "ab"]].to_numpy().sum()
+        row["both_vs_neither_mult"] = np.exp(both)
+        row["both_vs_neither_lo"], row["both_vs_neither_hi"] = np.exp(both - 1.96 * var ** 0.5), np.exp(both + 1.96 * var ** 0.5)
+        models.append(row)
+        for va in (0, 1):
+            for vb in (0, 1):
+                c = t[(t[a] == va) & (t[b] == vb)]
+                cells.append({"combo": f"{a} x {b}", a: va, b: vb, "games": len(c), "games_500plus": int((c["total_reviews"] >= 500).sum()),
+                              "weighted_median_reviews": wmedian(c["total_reviews"], c["weight"]) if len(c) else np.nan,
+                              "weighted_share_500plus": wmean((c["total_reviews"] >= 500).astype(float), c["weight"]) if len(c) else np.nan})
+    return pd.DataFrame(models), pd.DataFrame(cells)
+
+
+def rating_vs_systems(t: pd.DataFrame) -> dict:
+    """Do games that advertise more systems get rated worse? Games with 50+ reviews, unweighted."""
+    s = t[t["total_reviews"] >= 50]
+    return {"n": len(s), "spearman_rho": round(float(s["n_mechanic_flags"].corr(s["pct_positive"], method="spearman")), 3)}
 
 
 def compare(t: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -161,9 +268,7 @@ def compare(t: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     prevalence = pd.DataFrame(rows)
 
     # One feature at a time: log(1+reviews) ~ feature + release month + price band (WLS, HC1).
-    base = pd.get_dummies(t["month"].astype(int), prefix="m", drop_first=True, dtype=float)
-    for lvl in ["free", "5_to_10", "10_to_20", "20_plus"]:
-        base[f"price_{lvl}"] = (t["price_band"] == lvl).astype(float)
+    base = _controls(t)
     eff = []
     for col in FEATURES + ["n_mechanic_flags", "desc_words", "stated_upgrades", "n_achievements", "ach_rarest_pct"]:
         x = t[col].astype(float)
@@ -217,11 +322,34 @@ def run_mechanics() -> None:
     prev, eff = compare(t)
     prev.round(3).to_csv(OUT / "feature_by_group.csv", index=False)
     eff.round(4).to_csv(OUT / "feature_effects.csv", index=False)
+    joint = joint_model(t)
+    joint.round(4).to_csv(OUT / "joint_model.csv", index=False)
+    combo_models, combo_cells = combos(t)
+    combo_models.round(4).to_csv(OUT / "combo_models.csv", index=False)
+    combo_cells.round(3).to_csv(OUT / "combo_cells.csv", index=False)
+    th = with_hand_codes(t)
+    hand_single = singles(th)
+    hand_single.round(4).to_csv(OUT / "hand_single_effects.csv", index=False)
+    hand_joint = joint_model(th)
+    hand_joint.round(4).to_csv(OUT / "joint_model_hand.csv", index=False)
+    hand_models, hand_cells = combos(th)
+    hand_models.round(4).to_csv(OUT / "combo_models_hand.csv", index=False)
+    hand_cells.round(3).to_csv(OUT / "combo_cells_hand.csv", index=False)
+    rating = rating_vs_systems(t)
+    (OUT / "rating_vs_systems.json").write_text(json.dumps(rating, indent=2))
     _figure(t)
     pd.set_option("display.width", 220)
     print(t.groupby("group").size())
     print(prev.round(3).to_string())
     print(eff.round(3).to_string())
+    print("Joint model:\n" + joint.round(3).to_string(index=False))
+    print("Combinations:\n" + combo_models.round(3).T.to_string())
+    print(combo_cells.round(3).to_string(index=False))
+    print("Hand codes, single:\n" + hand_single.round(3).to_string(index=False))
+    print("Hand codes, joint:\n" + hand_joint.round(3).to_string(index=False))
+    print("Hand codes, combinations:\n" + hand_models.round(3).T.to_string())
+    print(hand_cells.round(3).to_string(index=False))
+    print(f"Advertised systems vs % positive (50+ reviews): Spearman {rating['spearman_rho']} (n = {rating['n']})")
     cols = ["rank", "name", "total_reviews", "pct_positive", "price_usd", "desc_words", "stated_upgrades", "stated_hours",
             "n_mechanic_flags", "skill_tree", "prestige", "automation", "coop", "collectibles", "finite_ending",
             "n_achievements", "ach_median_pct", "ach_rarest_pct", "ach_end_named", "ach_end_pct"]

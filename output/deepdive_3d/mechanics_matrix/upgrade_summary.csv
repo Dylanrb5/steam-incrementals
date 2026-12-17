@@ -1,0 +1,17 @@
+group,column,label,n_yes,n_no,n_unclear,median_reviews_yes,median_reviews_no
+Harvest,harvest_power,Power,8,4,2,3443.0,7477.5
+Harvest,harvest_rate,Rate,11,1,2,3312.0,4236.0
+Harvest,harvest_area,Area,9,4,1,4211.0,4635.0
+Harvest,reach,Reach,7,6,1,2675.0,5528.0
+Harvest,ability_power,Abilities,6,7,1,3325.0,4236.0
+Harvest,luck,Luck / crit,5,9,0,4211.0,4236.0
+Logistics,carry_capacity,Carry capacity,13,0,1,4211.0,
+Logistics,mobility,Mobility,11,1,2,4236.0,5034.0
+Logistics,sink_throughput,Sink throughput,11,2,1,5034.0,4223.5
+Logistics,auto_actions,Auto-actions,8,6,0,4173.0,4223.5
+Economy,unit_value,Value per unit,9,3,2,5034.0,3312.0
+Economy,supply_rate,Supply rate,2,12,0,7538.0,3761.5
+Automation,worker_count,Worker count,11,3,0,5034.0,2439.0
+Automation,worker_stats,Worker stats,11,2,1,5034.0,2187.0
+Leash / info,leash_length,Leash length,5,8,1,4211.0,3337.5
+Leash / info,detection,Detection,6,8,0,3761.5,5094.5

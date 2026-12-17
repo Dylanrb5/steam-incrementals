@@ -1,0 +1,13 @@
+combo,finite_target,tools,games,games_500plus,weighted_median_reviews,weighted_share_500plus,coop,automation
+finite_target x tools,0,0.0,115,14,5.0,0.039,,
+finite_target x tools,0,1.0,10,0,13.0,0.0,,
+finite_target x tools,1,0.0,26,8,48.0,0.162,,
+finite_target x tools,1,1.0,35,9,6.0,0.11,,
+coop x finite_target,0,,112,11,5.0,0.03,0.0,
+coop x finite_target,1,,40,11,6.0,0.121,0.0,
+coop x finite_target,0,,13,3,56.0,0.144,1.0,
+coop x finite_target,1,,21,6,48.0,0.148,1.0,
+automation x finite_target,0,,52,7,3.0,0.041,,0.0
+automation x finite_target,1,,25,6,12.0,0.115,,0.0
+automation x finite_target,0,,73,7,9.0,0.032,,1.0
+automation x finite_target,1,,36,11,20.0,0.139,,1.0

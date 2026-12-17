@@ -531,7 +531,7 @@ appid,name,genre_fit,theme,tone,art_style,text_based,desktop_idler,fanservice,st
 3515790,Capybara Achievement Clicker,core,nature_animals,cozy,pixel,0,0,0,0,high,achievement clicker
 2987880,Vision Ghost 2,none,horror_occult,dark,realistic,0,0,1,0,medium,adult mystery VN
 2975160,Rose and Cross,none,horror_occult,dark,realistic,0,0,0,0,high,horror walking sim
-5037510,Playrooms,none,horror_occult,surreal,3d,0,0,0,0,high,liminal ball-tidying horror
+5037510,Playrooms,core,horror_occult,surreal,3d,0,0,0,0,high,ball-collecting incremental with shift-end horror (relabeled from none Dec 2026)
 4741810,Pool Freak Out,none,everyday_life,humorous,3d,0,0,0,0,high,inflatables packing puzzle
 2826220,Tiny House,none,other,neutral,minimalist_ui,0,0,0,0,high,escape room
 2004080,Furnish Master,none,everyday_life,cozy,3d,0,0,0,0,high,furnishing sim
@@ -3777,7 +3777,7 @@ appid,name,genre_fit,theme,tone,art_style,text_based,desktop_idler,fanservice,st
 5050870,Dragon Decimator,core,fantasy,humorous,painterly,0,0,0,0,high,dragon clicker
 1957150,Chaos Law,none,everyday_life,surreal,anime,1,0,0,0,medium,meta VN
 3667390,Black Hole Fishing,core,cosmic_science,surreal,cartoon_2d,0,0,0,0,high,absurd fishing incremental
-5266240,Potato Please,partial,food_cooking,humorous,3d,0,0,0,0,medium,potato peeling sim
+5266240,Potato Please,core,food_cooking,humorous,3d,0,0,0,0,medium,potato peeling incremental: pile-peel-upgrade-automate (relabeled from partial Dec 2026)
 5409020,Spin To Win,core,everyday_life,humorous,pixel,0,0,0,0,high,fidget spinner arcade incremental
 1408380,RGB Simulator,none,abstract,neutral,3d,0,0,0,0,high,color game
 3186040,拖拖拉拉小菲镇,core,internet_meme,humorous,anime,0,0,0,0,medium,vtuber fan town idle

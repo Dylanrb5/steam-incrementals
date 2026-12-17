@@ -1,13 +1,13 @@
 {
-  "n_genre_2026_labeled": 1149,
-  "est_genre_2026": 3167,
-  "n_3d_labeled": 185,
-  "est_3d": 520,
-  "share_3d": 0.1642,
+  "n_genre_2026_labeled": 1150,
+  "est_genre_2026": 3168,
+  "n_3d_labeled": 186,
+  "est_3d": 521,
+  "share_3d": 0.1645,
   "counts_3d": {
-    "50plus": 99,
-    "hits": 30,
-    "breakouts": 13
+    "50plus": 100,
+    "hits": 31,
+    "breakouts": 14
   },
   "counts_other": {
     "50plus": 532,
@@ -24,67 +24,67 @@
   },
   "month_adjusted_ratio": {
     "paid_for_its_month": {
-      "obs_over_expected": 1.005,
+      "obs_over_expected": 1.013,
       "ci95": [
-        0.757,
-        1.275
+        0.776,
+        1.279
       ]
     },
     "hit": {
-      "obs_over_expected": 1.619,
+      "obs_over_expected": 1.671,
       "ci95": [
-        0.977,
-        2.484
+        0.983,
+        2.483
       ]
     },
     "breakout": {
-      "obs_over_expected": 3.123,
+      "obs_over_expected": 3.358,
       "ci95": [
-        1.33,
-        6.143
+        1.44,
+        6.333
       ]
     }
   },
   "is_3d_effect": [
     {
       "model": "ols_raw",
-      "multiplier": 1.208,
-      "mult_lo": 0.885,
-      "mult_hi": 1.649,
-      "p": 0.234,
-      "n": 1149
+      "multiplier": 1.221,
+      "mult_lo": 0.894,
+      "mult_hi": 1.668,
+      "p": 0.21,
+      "n": 1150
     },
     {
       "model": "ols_controls",
-      "multiplier": 1.348,
-      "mult_lo": 1.011,
-      "mult_hi": 1.797,
-      "p": 0.042,
-      "n": 1149
+      "multiplier": 1.359,
+      "mult_lo": 1.019,
+      "mult_hi": 1.814,
+      "p": 0.037,
+      "n": 1150
     },
     {
       "model": "ols_controls_tone",
-      "multiplier": 1.353,
-      "mult_lo": 1.009,
-      "mult_hi": 1.813,
-      "p": 0.043,
-      "n": 1149
+      "multiplier": 1.364,
+      "mult_lo": 1.017,
+      "mult_hi": 1.829,
+      "p": 0.038,
+      "n": 1150
     },
     {
       "model": "logit_paid_for_its_month",
-      "multiplier": 1.116,
-      "mult_lo": 0.767,
-      "mult_hi": 1.623,
-      "p": 0.568,
-      "n": 1149
+      "multiplier": 1.124,
+      "mult_lo": 0.773,
+      "mult_hi": 1.635,
+      "p": 0.54,
+      "n": 1150
     },
     {
       "model": "logit_hit",
-      "multiplier": 1.928,
-      "mult_lo": 1.129,
-      "mult_hi": 3.294,
-      "p": 0.016,
-      "n": 1149
+      "multiplier": 1.988,
+      "mult_lo": 1.17,
+      "mult_hi": 3.376,
+      "p": 0.011,
+      "n": 1150
     }
   ],
   "by_year": [
@@ -135,7 +135,7 @@
       "share_3d": 0.164,
       "hit_3d_6mo_plus": 0.059,
       "hit_all_6mo_plus": 0.073,
-      "labeled_3d": 185
+      "labeled_3d": 186
     }
   ]
 }

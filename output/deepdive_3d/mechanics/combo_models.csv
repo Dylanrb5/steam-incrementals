@@ -1,0 +1,4 @@
+combo,n,finite_target_mult,finite_target_lo,finite_target_hi,finite_target_p,tools_mult,tools_lo,tools_hi,tools_p,interaction_mult,interaction_lo,interaction_hi,interaction_p,both_vs_neither_mult,both_vs_neither_lo,both_vs_neither_hi,coop_mult,coop_lo,coop_hi,coop_p,automation_mult,automation_lo,automation_hi,automation_p
+finite_target x tools,186,2.6165,1.0927,6.2652,0.0308,3.0179,1.4022,6.4954,0.0047,0.43,0.1225,1.5097,0.1878,3.3952,1.6231,7.1019,,,,,,,,
+coop x finite_target,186,1.8739,0.9924,3.5384,0.0528,,,,,0.1637,0.0364,0.7353,0.0182,4.2776,1.4935,12.2515,13.9446,5.2208,37.246,0.0,,,,
+automation x finite_target,186,1.7579,0.8393,3.6822,0.1348,,,,,1.5032,0.4418,5.1147,0.5141,2.1685,0.8937,5.2617,,,,,0.8206,0.3857,1.746,0.6078
