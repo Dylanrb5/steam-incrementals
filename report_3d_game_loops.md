@@ -984,12 +984,65 @@ With 31 columns and these sample sizes, a few differences are expected by chance
 
 ### What the comparison games' reviews complain about
 
-These complaints come from about 10 reviews per game. The hits' reviews weren't coded the same way, so this is description, not a comparison.
+These complaints come from about 10 reviews per game. The hits' reviews were read later with a larger sample (20 per game, [next section](#what-the-hits-reviews-complain-about)), so compare the two loosely.
 
 - **Too short, or progression runs out.** Grind Up took one reviewer about 40 minutes. Too Many Balls was maxed out in about 30 minutes. Hammer these nails!, A Game About Picking Fruits and AMMO DUMP take about 1.5 hours each. Bean in a Ball Pit hits a ceiling within the first hour. Some hits are also short (One Million Coins runs about 2 hours), so short alone doesn't sink a game.
 - **Bugs and performance:** 12 of 20. Examples include Crypto in a Haystack's Chapter 2 lag, the stuck crews in Sea to Land, 7 FPS in Bean in a Ball Pit, and achievements that don't work in At Once, My Lord!.
 - **AI-art accusations:** 4 of 20 (Beellionaire, Space Numbers Go Up, GRASS.EXE, Billion Egg Farm).
 - **Feedback that undercuts the loop.** Beellionaire pays less per liter as the jar fills. Hammer these nails! pays the same for small and large projects. Just One More Coin's coins are a textured mass with no physics. These complaints are about the core action not feeling good, more than about missing systems.
+
+### What the hits' reviews complain about
+
+For each of the 14 hits, 20 English reviews were read on Steam Community, 10 from the "top rated" sort and 10 from "most recent", on 16 Dec 2026. Criticisms were collected from negative reviews and from the caveats in positive ones.
+- **Not a measure of the rating.** "Top rated" means most voted helpful, and detailed negative reviews get voted up. So the share of negative reviews in these samples (SHRED 7 of 20, Moon Sweepers 12 of 20) is far above the games' actual ratings (96% and 82% positive).
+- **Rough counts.** A count like "5 of 20" shows how prominent a complaint is, not how common it is among all players.
+
+| Game | Negative in sample | Main criticism | Also raised |
+|---|---|---|---|
+| Moon Sweepers | 12 / 20 | Content runs out long before the moon does: everything is unlocked after roughly 2–10 hours with about 99% of the moon still to clean, and what's left is waiting for robots (10 reviews) | Robots and vehicles too slow; FPS collapses as robots multiply (3); bugs and janky conveyors (5); feels unfinished (5); "vibe-coded" accusations (4) |
+| SHRED A BILLION | 7 / 20 | Suspected undisclosed AI-generated content, and suspicion that the rating is inflated (all 7 negative reviews) | Upgrades that make no sense (a 25% and a 0.25% bonus at the same price), a skill tree of near-identical "+X%" nodes, nothing to spend on late; short (about 3–4 hours) |
+| Potato Please | 7 / 20 | The peeling stops being the game: later tasks become repetitive hold-a-key or hauling chores (5) | New tools make old ones obsolete; short (2–4 hours) for $9.99 (value complaints: 2); weak, abrupt story |
+| Lost Bitcoin | 5 / 20 | AI-generated music, textures and text (6, including some positive reviews) | Grindy late game of holding the vacuum (4); weak factory section (4); upgrades that make no sense (3); performance drops as the yard fills |
+| Scale the Depths | 4 / 20 | Upgrades and money reset in each new area (5) | Repetitive loop (5); only 4 areas, too short (3); fish-cleaning busywork; hard to see customers' preferences |
+| Quadrillion Carrots | 4 / 20 | The title: there are about 0.3–1 million carrots, not a quadrillion (9) | Ends after about 6 hours with nothing to spend on (3); New Game+ just repeats; the vacuum makes other tools and bots obsolete |
+| One Million Coins | 3 / 20 | Very short: 100% in under 1–3 hours (5) | Mostly holding the mouse button; perks that duplicate or break the cap; AI-written accusations (2); a crash that reset progress |
+| SCRAPSCRAP | 1 / 20 | Wants more: one map, more planets or an expansion (9) | Beaten in 3–4 hours (4); laggy physics late game (3); progression ramps too fast mid-game |
+| CRACK | 1 / 20 | Slow, off-putting start (2) | Upgrade costs outpace income; incremental mode ends abruptly and loses the base game's mystery; small UI clarity issues |
+| Berry Bury Berry | 1 / 20 | The loop gets repetitive and pacing slows in the mid-to-late game (2) | Weak ending; janky; tagged idle despite having no automation |
+| Can 'Em All | 1 / 20 | Wants co-op (3) and more content (3) | Prestige is pointless: every permanent upgrade can be bought in the first run, so there's no reason to replay (3) |
+| No Asteroids | 0 / 20 | Repetitive core loop (2) | Progression speeds up so much the asteroid is erased early, then nothing to do (1); unclear upgrades; better with friends than solo |
+| Playrooms | 0 / 20 | Wants more balls, rooms and chapters (3) | Jump scares too frequent for some (2; a cozy mode exists); no New Game+ |
+| Selkie's Salvage&Co. | 0 / 20 | Almost no criticism; some upgrades feel worthless (1) | Wants more interaction with Selkie; no reward for clearing the whole ocean |
+
+**Patterns across the hits:**
+
+1. **Running out before the pile does.**
+   - The most damaging complaint is when progression ends but the target is still far from done.
+   - **Moon Sweepers:** about 99% of the moon left after everything is unlocked. This is the main reason it has the lowest rating of the 14 (82%).
+   - **Quadrillion Carrots:** the reverse problem, a target that promised far more than the game holds.
+   - **No Asteroids:** a milder version, where you finish so fast you're done early.
+   - **The lesson:** the pile has to be sized to the upgrade curve. Too big and the late game is waiting; too small or oversold and players feel cheated.
+2. **Upgrades that stop mattering.** Raised in 11 of 14 games:
+   - New tools that make old ones obsolete (Potato Please, Quadrillion Carrots).
+   - Prestige you can max in one run (Can 'Em All).
+   - "+X%" filler nodes and illogical prices (SHRED, Lost Bitcoin).
+   - Resets that wipe upgrades (Scale the Depths).
+   - Upgrades that feel worthless (Selkie, Moon Sweepers).
+   
+   This matches the comparison games' complaint about upgrades running out or not being felt, so even hits get it.
+3. **Short is mostly forgiven.**
+   - Eight hits are called short (about 1–6 hours).
+   - But the complaint is usually a wish for more, not an objection ("wants more planets"). It only turns into a value complaint at the top of the price range (Potato Please, $9.99).
+   - One Million Coins, the shortest, is also the cheapest ($2.49).
+4. **AI accusations are more common among hits than in the comparison set.**
+   - Hits: 6 of 14 (strong in SHRED, Lost Bitcoin, Moon Sweepers; minor in One Million Coins, Potato Please, No Asteroids).
+   - Comparison set: 4 of 20.
+   - Visibility probably explains part of it: popular games attract more scrutiny and more skeptical reviewers.
+5. **Bugs and performance matter less than among the comparison games.**
+   - Serious performance problems appear mainly in the automation-heavy, physics-heavy late games (Moon Sweepers, Lost Bitcoin, SCRAPSCRAP).
+   - Several hits have almost no bug complaints: Playrooms, Selkie, Can 'Em All, Berry Bury Berry.
+   - Among the comparison games, bugs and performance came up in 12 of 20.
+6. **The best-rated hits get almost no criticism except "more, please"** (Playrooms 98%, Selkie 99%, SCRAPSCRAP 97%, Berry Bury Berry 98%).
 
 ### The 20 comparison games at a glance
 
@@ -1120,6 +1173,22 @@ The comparison in section 5 shows the third point is not a small one: with uneve
 **Couldn't be read (HTTP 403):**
 - Destructoid's pages on Moon Sweepers, No Asteroids and Potato Please
 - Dot Esports on CRACK 2.0
+
+**Hits' review criticism (section 5).** Top-rated and most-recent English reviews on Steam Community, read 2026-12-16, 20 per game:
+- SCRAPSCRAP: [top rated](https://steamcommunity.com/app/5279840/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5279840/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Playrooms: [top rated](https://steamcommunity.com/app/5037510/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5037510/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- SHRED A BILLION: [top rated](https://steamcommunity.com/app/5472080/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5472080/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Can 'Em All: [top rated](https://steamcommunity.com/app/5133900/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5133900/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Quadrillion Carrots: [top rated](https://steamcommunity.com/app/5152560/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5152560/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- One Million Coins: [top rated](https://steamcommunity.com/app/5258340/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5258340/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Berry Bury Berry: [top rated](https://steamcommunity.com/app/3370870/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/3370870/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Moon Sweepers: [top rated](https://steamcommunity.com/app/5335510/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5335510/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Potato Please: [top rated](https://steamcommunity.com/app/5266240/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5266240/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- CRACK: [top rated](https://steamcommunity.com/app/4312190/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/4312190/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- No Asteroids: [top rated](https://steamcommunity.com/app/5527800/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5527800/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Scale the Depths: [top rated](https://steamcommunity.com/app/3198890/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/3198890/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Selkie's Salvage&Co.: [top rated](https://steamcommunity.com/app/4984870/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/4984870/reviews/?browsefilter=mostrecent&filterLanguage=english)
+- Lost Bitcoin: [top rated](https://steamcommunity.com/app/5427110/reviews/?browsefilter=toprated&filterLanguage=english), [most recent](https://steamcommunity.com/app/5427110/reviews/?browsefilter=mostrecent&filterLanguage=english)
 
 **Comparison set (section 5).** Each game's Steam store page text (from the project database) and its top-rated English reviews on Steam Community, read 2026-12-16:
 - [A Game About Picking Fruits](https://steamcommunity.com/app/5243280/reviews/?browsefilter=toprated&filterLanguage=english)
