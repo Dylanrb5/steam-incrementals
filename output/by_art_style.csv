@@ -1,0 +1,9 @@
+art_style,n_labeled,est_games,ess,median_success,mean_success,rate_50plus,hit_rate,hits,best_example,best_example_reviews,small_n
+3d,162,349.0411,96.3139,-0.1664,0.2106,0.3266,0.0917,32,Cell to Singularity - Evolution Never Ends,29120,False
+anime,160,311.9709,92.1537,0.6447,0.7708,0.3879,0.1154,36,Crush Crush,28756,False
+cartoon_2d,432,813.8755,246.8116,0.4829,0.679,0.4104,0.1401,114,Bongo Cat,119537,False
+minimalist_ui,244,501.1815,142.6755,0.2732,0.3059,0.3552,0.1117,56,Melvor Idle,14866,False
+mixed_other,12,27.5868,7.3239,-0.3574,0.2,0.29,0.145,4,Duck Simulator 2,2860,False
+painterly,101,194.5205,57.9931,0.713,0.584,0.3958,0.0823,16,Idle Champions of the Forgotten Realms,15185,False
+pixel,331,697.2887,195.1959,-0.0671,0.3679,0.3399,0.119,83,TBH: Task Bar Hero,63209,False
+realistic,91,157.2437,51.3385,0.8397,0.6507,0.4706,0.0954,15,Ravenous Devils,9634,False

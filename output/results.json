@@ -1,0 +1,1081 @@
+{
+  "snapshot": "2026-12-15",
+  "descriptives": {
+    "genre_fit_share": {
+      "core": 0.433,
+      "none": 0.449,
+      "partial": 0.118
+    },
+    "est_tagged_games": 9955,
+    "n_genre_labeled": 2387,
+    "est_genre_games": 5481,
+    "n_model": 1533,
+    "est_model_games": 3053,
+    "model_rates": {
+      "paid_for_its_month_50plus": 0.3744,
+      "hit_500plus": 0.1166,
+      "breakout_2000plus": 0.0406
+    },
+    "model_median_reviews": 26.0,
+    "model_counts": {
+      "hits": 356,
+      "breakouts": 124,
+      "paid_for_its_month": 1143
+    },
+    "core_hit_rate": 0.1292,
+    "core_median_success": 0.444,
+    "partial_hit_rate": 0.0742,
+    "partial_median_success": -0.357,
+    "releases_by_year": {
+      "2015.0": 9,
+      "2016.0": 22,
+      "2017.0": 53,
+      "2018.0": 63,
+      "2019.0": 69,
+      "2020.0": 74,
+      "2021.0": 147,
+      "2022.0": 180,
+      "2023.0": 278,
+      "2024.0": 547,
+      "2025.0": 871,
+      "2026.0": 3167
+    },
+    "top30_share_of_reviews": 0.484
+  },
+  "opportunity": {
+    "prior_theme_tone": {
+      "a": 11.016,
+      "b": 83.232,
+      "prior_mean": 0.1169,
+      "prior_strength_games": 94.2,
+      "overall_rate": 0.1166
+    },
+    "prior_theme": {
+      "a": 57.931,
+      "b": 446.464,
+      "prior_mean": 0.1149,
+      "prior_strength_games": 504.4,
+      "overall_rate": 0.1166
+    },
+    "prior_tone": {
+      "a": 44.277,
+      "b": 324.764,
+      "prior_mean": 0.12,
+      "prior_strength_games": 369.0,
+      "overall_rate": 0.1166
+    },
+    "rank_agreement_hit_vs_50plus_spearman": 0.937,
+    "top_cells": [
+      {
+        "theme": "nature_animals",
+        "tone": "surreal",
+        "n_labeled": 8,
+        "post_rate": 0.157,
+        "lift": 1.343,
+        "recent_share": 0.001,
+        "opportunity": 2.686,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "fanservice",
+        "tone": "dark",
+        "n_labeled": 5,
+        "post_rate": 0.131,
+        "lift": 1.125,
+        "recent_share": 0.0,
+        "opportunity": 2.249,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "cosmic_science",
+        "tone": "humorous",
+        "n_labeled": 9,
+        "post_rate": 0.131,
+        "lift": 1.122,
+        "recent_share": 0.002,
+        "opportunity": 2.243,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "horror_occult",
+        "tone": "humorous",
+        "n_labeled": 7,
+        "post_rate": 0.138,
+        "lift": 1.181,
+        "recent_share": 0.004,
+        "opportunity": 2.038,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "history_myth",
+        "tone": "dark",
+        "n_labeled": 5,
+        "post_rate": 0.116,
+        "lift": 0.999,
+        "recent_share": 0.001,
+        "opportunity": 1.998,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "horror_occult",
+        "tone": "surreal",
+        "n_labeled": 5,
+        "post_rate": 0.126,
+        "lift": 1.082,
+        "recent_share": 0.003,
+        "opportunity": 1.992,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "internet_meme",
+        "tone": "neutral",
+        "n_labeled": 11,
+        "post_rate": 0.115,
+        "lift": 0.987,
+        "recent_share": 0.002,
+        "opportunity": 1.975,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "everyday_life",
+        "tone": "surreal",
+        "n_labeled": 7,
+        "post_rate": 0.11,
+        "lift": 0.945,
+        "recent_share": 0.003,
+        "opportunity": 1.806,
+        "beats_average_90": false,
+        "trails_average_90": false
+      }
+    ],
+    "bottom_cells": [
+      {
+        "theme": "fanservice",
+        "tone": "neutral",
+        "n_labeled": 63,
+        "post_rate": 0.082,
+        "lift": 0.706,
+        "recent_share": 0.027,
+        "opportunity": 0.464,
+        "beats_average_90": false,
+        "trails_average_90": true
+      },
+      {
+        "theme": "abstract",
+        "tone": "neutral",
+        "n_labeled": 81,
+        "post_rate": 0.095,
+        "lift": 0.818,
+        "recent_share": 0.041,
+        "opportunity": 0.433,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "nature_animals",
+        "tone": "humorous",
+        "n_labeled": 59,
+        "post_rate": 0.104,
+        "lift": 0.891,
+        "recent_share": 0.053,
+        "opportunity": 0.416,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "fantasy",
+        "tone": "neutral",
+        "n_labeled": 94,
+        "post_rate": 0.101,
+        "lift": 0.865,
+        "recent_share": 0.053,
+        "opportunity": 0.404,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "nature_animals",
+        "tone": "cozy",
+        "n_labeled": 179,
+        "post_rate": 0.116,
+        "lift": 0.998,
+        "recent_share": 0.137,
+        "opportunity": 0.289,
+        "beats_average_90": false,
+        "trails_average_90": false
+      }
+    ],
+    "themes": [
+      {
+        "theme": "other",
+        "n_labeled": 21,
+        "post_rate": 0.111,
+        "lift": 0.954,
+        "recent_share": 0.019,
+        "opportunity": 1.798,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "cosmic_science",
+        "n_labeled": 26,
+        "post_rate": 0.12,
+        "lift": 1.028,
+        "recent_share": 0.024,
+        "opportunity": 1.707,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "horror_occult",
+        "n_labeled": 45,
+        "post_rate": 0.127,
+        "lift": 1.085,
+        "recent_share": 0.028,
+        "opportunity": 1.669,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "food_cooking",
+        "n_labeled": 84,
+        "post_rate": 0.116,
+        "lift": 0.992,
+        "recent_share": 0.029,
+        "opportunity": 1.489,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "internet_meme",
+        "n_labeled": 114,
+        "post_rate": 0.113,
+        "lift": 0.97,
+        "recent_share": 0.036,
+        "opportunity": 1.312,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "fanservice",
+        "n_labeled": 129,
+        "post_rate": 0.113,
+        "lift": 0.969,
+        "recent_share": 0.047,
+        "opportunity": 1.146,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "history_myth",
+        "n_labeled": 118,
+        "post_rate": 0.117,
+        "lift": 1.001,
+        "recent_share": 0.07,
+        "opportunity": 0.975,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "business_money",
+        "n_labeled": 105,
+        "post_rate": 0.11,
+        "lift": 0.942,
+        "recent_share": 0.066,
+        "opportunity": 0.942,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "abstract",
+        "n_labeled": 125,
+        "post_rate": 0.101,
+        "lift": 0.868,
+        "recent_share": 0.07,
+        "opportunity": 0.845,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "everyday_life",
+        "n_labeled": 66,
+        "post_rate": 0.105,
+        "lift": 0.904,
+        "recent_share": 0.081,
+        "opportunity": 0.815,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "scifi_space",
+        "n_labeled": 105,
+        "post_rate": 0.113,
+        "lift": 0.968,
+        "recent_share": 0.119,
+        "opportunity": 0.722,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "fantasy",
+        "n_labeled": 332,
+        "post_rate": 0.131,
+        "lift": 1.124,
+        "recent_share": 0.204,
+        "opportunity": 0.64,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "theme": "nature_animals",
+        "n_labeled": 263,
+        "post_rate": 0.116,
+        "lift": 0.998,
+        "recent_share": 0.207,
+        "opportunity": 0.565,
+        "beats_average_90": false,
+        "trails_average_90": false
+      }
+    ],
+    "tones": [
+      {
+        "tone": "surreal",
+        "n_labeled": 58,
+        "post_rate": 0.123,
+        "lift": 1.055,
+        "recent_share": 0.037,
+        "opportunity": 2.111,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "tone": "dark",
+        "n_labeled": 80,
+        "post_rate": 0.128,
+        "lift": 1.095,
+        "recent_share": 0.073,
+        "opportunity": 1.706,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "tone": "earnest",
+        "n_labeled": 138,
+        "post_rate": 0.122,
+        "lift": 1.049,
+        "recent_share": 0.098,
+        "opportunity": 1.416,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "tone": "humorous",
+        "n_labeled": 470,
+        "post_rate": 0.134,
+        "lift": 1.152,
+        "recent_share": 0.258,
+        "opportunity": 0.957,
+        "beats_average_90": true,
+        "trails_average_90": false
+      },
+      {
+        "tone": "cozy",
+        "n_labeled": 341,
+        "post_rate": 0.115,
+        "lift": 0.988,
+        "recent_share": 0.266,
+        "opportunity": 0.808,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "tone": "neutral",
+        "n_labeled": 446,
+        "post_rate": 0.097,
+        "lift": 0.834,
+        "recent_share": 0.268,
+        "opportunity": 0.679,
+        "beats_average_90": false,
+        "trails_average_90": true
+      }
+    ],
+    "art": [
+      {
+        "art_style": "mixed_other",
+        "n_labeled": 12,
+        "post_rate": 0.115,
+        "lift": 0.988,
+        "recent_share": 0.009,
+        "opportunity": 1.975,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "realistic",
+        "n_labeled": 91,
+        "post_rate": 0.112,
+        "lift": 0.958,
+        "recent_share": 0.052,
+        "opportunity": 1.349,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "anime",
+        "n_labeled": 160,
+        "post_rate": 0.115,
+        "lift": 0.983,
+        "recent_share": 0.069,
+        "opportunity": 1.199,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "painterly",
+        "n_labeled": 101,
+        "post_rate": 0.109,
+        "lift": 0.936,
+        "recent_share": 0.082,
+        "opportunity": 1.042,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "minimalist_ui",
+        "n_labeled": 244,
+        "post_rate": 0.113,
+        "lift": 0.973,
+        "recent_share": 0.122,
+        "opportunity": 0.891,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "3d",
+        "n_labeled": 162,
+        "post_rate": 0.108,
+        "lift": 0.93,
+        "recent_share": 0.153,
+        "opportunity": 0.76,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "cartoon_2d",
+        "n_labeled": 432,
+        "post_rate": 0.126,
+        "lift": 1.08,
+        "recent_share": 0.249,
+        "opportunity": 0.692,
+        "beats_average_90": false,
+        "trails_average_90": false
+      },
+      {
+        "art_style": "pixel",
+        "n_labeled": 331,
+        "post_rate": 0.116,
+        "lift": 0.997,
+        "recent_share": 0.264,
+        "opportunity": 0.62,
+        "beats_average_90": false,
+        "trails_average_90": false
+      }
+    ],
+    "cells_small_n": 20,
+    "cells_total": 68
+  },
+  "regression": {
+    "dropped_no_price": 1,
+    "ols_success": {
+      "n": 1532,
+      "r2": 0.288,
+      "adj_r2": 0.27
+    },
+    "ols_success_tags": {
+      "n": 1532,
+      "r2": 0.347,
+      "adj_r2": 0.324
+    },
+    "logit_hit": {
+      "n": 1532
+    },
+    "top_tags_used": [
+      "Casual",
+      "Singleplayer",
+      "2D",
+      "Simulation",
+      "Indie",
+      "Relaxing",
+      "Strategy",
+      "Cute",
+      "Management",
+      "Pixel Graphics",
+      "Colorful",
+      "Resource Management",
+      "Free to Play",
+      "RPG",
+      "Point & Click"
+    ],
+    "tree": {
+      "cv_r2_linear": 0.266,
+      "cv_r2_trees": 0.292,
+      "top_features": {
+        "price_free": 0.2718,
+        "log_languages": 0.1868,
+        "price_5_to_10": 0.0638,
+        "tag_Pixel Graphics": 0.0323,
+        "core_fit": 0.0289,
+        "price_10_to_20": 0.0212,
+        "tag_Simulation": 0.019,
+        "tag_Free to Play": 0.018,
+        "release_year_c": 0.0144,
+        "fanservice_flag": 0.012
+      }
+    },
+    "ols_key_terms": {
+      "const": {
+        "review_multiplier": 0.187,
+        "mult_lo": 0.12,
+        "mult_hi": 0.291,
+        "p": 0.0
+      },
+      "price_free": {
+        "review_multiplier": 9.148,
+        "mult_lo": 7.18,
+        "mult_hi": 11.654,
+        "p": 0.0
+      },
+      "price_5_to_10": {
+        "review_multiplier": 3.905,
+        "mult_lo": 2.823,
+        "mult_hi": 5.403,
+        "p": 0.0
+      },
+      "price_10_to_20": {
+        "review_multiplier": 4.374,
+        "mult_lo": 2.084,
+        "mult_hi": 9.181,
+        "p": 0.0
+      },
+      "price_20_plus": {
+        "review_multiplier": 0.779,
+        "mult_lo": 0.149,
+        "mult_hi": 4.08,
+        "p": 0.768
+      },
+      "has_demo": {
+        "review_multiplier": 1.604,
+        "mult_lo": 1.148,
+        "mult_hi": 2.241,
+        "p": 0.006
+      },
+      "early_access": {
+        "review_multiplier": 1.011,
+        "mult_lo": 0.683,
+        "mult_hi": 1.496,
+        "p": 0.958
+      },
+      "log_languages": {
+        "review_multiplier": 1.507,
+        "mult_lo": 1.373,
+        "mult_hi": 1.654,
+        "p": 0.0
+      },
+      "release_year_c": {
+        "review_multiplier": 0.979,
+        "mult_lo": 0.939,
+        "mult_hi": 1.02,
+        "p": 0.315
+      },
+      "core_fit": {
+        "review_multiplier": 1.949,
+        "mult_lo": 1.519,
+        "mult_hi": 2.5,
+        "p": 0.0
+      },
+      "text_based": {
+        "review_multiplier": 1.604,
+        "mult_lo": 0.903,
+        "mult_hi": 2.847,
+        "p": 0.107
+      },
+      "desktop_idler": {
+        "review_multiplier": 0.87,
+        "mult_lo": 0.594,
+        "mult_hi": 1.275,
+        "p": 0.476
+      },
+      "fanservice_flag": {
+        "review_multiplier": 1.552,
+        "mult_lo": 0.635,
+        "mult_hi": 3.793,
+        "p": 0.335
+      },
+      "steam_item_farm": {
+        "review_multiplier": 0.458,
+        "mult_lo": 0.317,
+        "mult_hi": 0.663,
+        "p": 0.0
+      },
+      "tone_humorous": {
+        "review_multiplier": 1.237,
+        "mult_lo": 0.934,
+        "mult_hi": 1.638,
+        "p": 0.137
+      },
+      "tone_surreal": {
+        "review_multiplier": 1.354,
+        "mult_lo": 0.641,
+        "mult_hi": 2.858,
+        "p": 0.427
+      },
+      "tone_cozy": {
+        "review_multiplier": 1.421,
+        "mult_lo": 0.998,
+        "mult_hi": 2.022,
+        "p": 0.051
+      },
+      "tone_dark": {
+        "review_multiplier": 1.627,
+        "mult_lo": 1.001,
+        "mult_hi": 2.645,
+        "p": 0.049
+      },
+      "tone_earnest": {
+        "review_multiplier": 1.307,
+        "mult_lo": 0.836,
+        "mult_hi": 2.044,
+        "p": 0.24
+      },
+      "art_pixel": {
+        "review_multiplier": 1.295,
+        "mult_lo": 0.912,
+        "mult_hi": 1.838,
+        "p": 0.149
+      },
+      "art_cartoon_2d": {
+        "review_multiplier": 1.201,
+        "mult_lo": 0.84,
+        "mult_hi": 1.717,
+        "p": 0.315
+      },
+      "art_anime": {
+        "review_multiplier": 1.342,
+        "mult_lo": 0.817,
+        "mult_hi": 2.205,
+        "p": 0.245
+      },
+      "art_painterly": {
+        "review_multiplier": 1.253,
+        "mult_lo": 0.751,
+        "mult_hi": 2.091,
+        "p": 0.388
+      },
+      "art_3d": {
+        "review_multiplier": 1.155,
+        "mult_lo": 0.781,
+        "mult_hi": 1.709,
+        "p": 0.47
+      },
+      "art_realistic": {
+        "review_multiplier": 0.95,
+        "mult_lo": 0.537,
+        "mult_hi": 1.681,
+        "p": 0.86
+      },
+      "art_mixed_other": {
+        "review_multiplier": 1.357,
+        "mult_lo": 0.328,
+        "mult_hi": 5.619,
+        "p": 0.674
+      },
+      "theme_scifi_space": {
+        "review_multiplier": 1.033,
+        "mult_lo": 0.679,
+        "mult_hi": 1.574,
+        "p": 0.878
+      },
+      "theme_cosmic_science": {
+        "review_multiplier": 1.52,
+        "mult_lo": 0.619,
+        "mult_hi": 3.731,
+        "p": 0.361
+      },
+      "theme_business_money": {
+        "review_multiplier": 0.856,
+        "mult_lo": 0.537,
+        "mult_hi": 1.366,
+        "p": 0.515
+      },
+      "theme_everyday_life": {
+        "review_multiplier": 0.544,
+        "mult_lo": 0.32,
+        "mult_hi": 0.925,
+        "p": 0.024
+      },
+      "theme_nature_animals": {
+        "review_multiplier": 1.024,
+        "mult_lo": 0.696,
+        "mult_hi": 1.506,
+        "p": 0.906
+      },
+      "theme_food_cooking": {
+        "review_multiplier": 0.848,
+        "mult_lo": 0.468,
+        "mult_hi": 1.537,
+        "p": 0.588
+      },
+      "theme_horror_occult": {
+        "review_multiplier": 0.675,
+        "mult_lo": 0.31,
+        "mult_hi": 1.471,
+        "p": 0.323
+      },
+      "theme_history_myth": {
+        "review_multiplier": 0.922,
+        "mult_lo": 0.593,
+        "mult_hi": 1.434,
+        "p": 0.719
+      },
+      "theme_internet_meme": {
+        "review_multiplier": 1.452,
+        "mult_lo": 0.869,
+        "mult_hi": 2.425,
+        "p": 0.154
+      },
+      "theme_fanservice": {
+        "review_multiplier": 0.738,
+        "mult_lo": 0.288,
+        "mult_hi": 1.889,
+        "p": 0.526
+      },
+      "theme_abstract": {
+        "review_multiplier": 1.325,
+        "mult_lo": 0.86,
+        "mult_hi": 2.043,
+        "p": 0.202
+      },
+      "theme_other": {
+        "review_multiplier": 0.761,
+        "mult_lo": 0.395,
+        "mult_hi": 1.467,
+        "p": 0.414
+      }
+    }
+  },
+  "tone_test": {
+    "table": {
+      "humorous": {
+        "share_games": 0.2893,
+        "hit_rate": 0.1404,
+        "rate_50plus": 0.4122,
+        "mean_success": 0.5634,
+        "hit_lift": 1.2041,
+        "lift_50plus": 1.1009,
+        "share_games_lo": 0.2596,
+        "hit_rate_lo": 0.1168,
+        "rate_50plus_lo": 0.3696,
+        "mean_success_lo": 0.3567,
+        "hit_lift_lo": 1.0286,
+        "lift_50plus_lo": 0.9871,
+        "share_games_hi": 0.3183,
+        "hit_rate_hi": 0.1656,
+        "rate_50plus_hi": 0.4579,
+        "mean_success_hi": 0.7712,
+        "hit_lift_hi": 1.3897,
+        "lift_50plus_hi": 1.2229,
+        "n_labeled": 470,
+        "share_recent_releases": 0.2583,
+        "share_all_releases": 0.2828
+      },
+      "surreal": {
+        "share_games": 0.0369,
+        "hit_rate": 0.1333,
+        "rate_50plus": 0.3909,
+        "mean_success": 0.2821,
+        "hit_lift": 1.1428,
+        "lift_50plus": 1.0441,
+        "share_games_lo": 0.025,
+        "hit_rate_lo": 0.0687,
+        "rate_50plus_lo": 0.2679,
+        "mean_success_lo": -0.3353,
+        "hit_lift_lo": 0.5927,
+        "lift_50plus_lo": 0.7154,
+        "share_games_hi": 0.0503,
+        "hit_rate_hi": 0.223,
+        "rate_50plus_hi": 0.575,
+        "mean_success_hi": 1.113,
+        "hit_lift_hi": 1.8816,
+        "lift_50plus_hi": 1.5357,
+        "n_labeled": 58,
+        "share_recent_releases": 0.0368,
+        "share_all_releases": 0.0349
+      },
+      "cozy": {
+        "share_games": 0.224,
+        "hit_rate": 0.1126,
+        "rate_50plus": 0.3699,
+        "mean_success": 0.5905,
+        "hit_lift": 0.9654,
+        "lift_50plus": 0.988,
+        "share_games_lo": 0.1947,
+        "hit_rate_lo": 0.087,
+        "rate_50plus_lo": 0.3214,
+        "mean_success_lo": 0.3546,
+        "hit_lift_lo": 0.7622,
+        "lift_50plus_lo": 0.8585,
+        "share_games_hi": 0.2535,
+        "hit_rate_hi": 0.1395,
+        "rate_50plus_hi": 0.4239,
+        "mean_success_hi": 0.8417,
+        "hit_lift_hi": 1.1795,
+        "lift_50plus_hi": 1.1321,
+        "n_labeled": 341,
+        "share_recent_releases": 0.2657,
+        "share_all_releases": 0.2374
+      },
+      "dark": {
+        "share_games": 0.0492,
+        "hit_rate": 0.1465,
+        "rate_50plus": 0.4129,
+        "mean_success": 0.7489,
+        "hit_lift": 1.2565,
+        "lift_50plus": 1.1029,
+        "share_games_lo": 0.0357,
+        "hit_rate_lo": 0.0921,
+        "rate_50plus_lo": 0.31,
+        "mean_success_lo": 0.2755,
+        "hit_lift_lo": 0.7779,
+        "lift_50plus_lo": 0.828,
+        "share_games_hi": 0.063,
+        "hit_rate_hi": 0.221,
+        "rate_50plus_hi": 0.5548,
+        "mean_success_hi": 1.2992,
+        "hit_lift_hi": 1.8798,
+        "lift_50plus_hi": 1.4817,
+        "n_labeled": 80,
+        "share_recent_releases": 0.0733,
+        "share_all_releases": 0.0653
+      },
+      "earnest": {
+        "share_games": 0.0861,
+        "hit_rate": 0.1256,
+        "rate_50plus": 0.4035,
+        "mean_success": 0.6862,
+        "hit_lift": 1.0772,
+        "lift_50plus": 1.0777,
+        "share_games_lo": 0.0677,
+        "hit_rate_lo": 0.0858,
+        "rate_50plus_lo": 0.3213,
+        "mean_success_lo": 0.3534,
+        "hit_lift_lo": 0.7413,
+        "lift_50plus_lo": 0.8581,
+        "share_games_hi": 0.105,
+        "hit_rate_hi": 0.1794,
+        "rate_50plus_hi": 0.5031,
+        "mean_success_hi": 1.08,
+        "hit_lift_hi": 1.5266,
+        "lift_50plus_hi": 1.3436,
+        "n_labeled": 138,
+        "share_recent_releases": 0.0976,
+        "share_all_releases": 0.0953
+      },
+      "neutral": {
+        "share_games": 0.3146,
+        "hit_rate": 0.0885,
+        "rate_50plus": 0.327,
+        "mean_success": 0.2833,
+        "hit_lift": 0.759,
+        "lift_50plus": 0.8732,
+        "share_games_lo": 0.2851,
+        "hit_rate_lo": 0.0701,
+        "rate_50plus_lo": 0.2948,
+        "mean_success_lo": 0.1125,
+        "hit_lift_lo": 0.6104,
+        "lift_50plus_lo": 0.7872,
+        "share_games_hi": 0.3436,
+        "hit_rate_hi": 0.1084,
+        "rate_50plus_hi": 0.3648,
+        "mean_success_hi": 0.4714,
+        "hit_lift_hi": 0.9184,
+        "lift_50plus_hi": 0.9743,
+        "n_labeled": 446,
+        "share_recent_releases": 0.2683,
+        "share_all_releases": 0.2844
+      }
+    },
+    "regression_adjusted": {
+      "humorous": {
+        "review_multiplier": 1.237,
+        "mult_ci": [
+          0.934,
+          1.638
+        ],
+        "p": 0.1374,
+        "hit_odds_ratio": 1.386,
+        "or_ci": [
+          0.937,
+          2.051
+        ]
+      },
+      "surreal": {
+        "review_multiplier": 1.354,
+        "mult_ci": [
+          0.641,
+          2.858
+        ],
+        "p": 0.4272,
+        "hit_odds_ratio": 2.098,
+        "or_ci": [
+          0.889,
+          4.953
+        ]
+      },
+      "cozy": {
+        "review_multiplier": 1.421,
+        "mult_ci": [
+          0.998,
+          2.022
+        ],
+        "p": 0.0512,
+        "hit_odds_ratio": 1.08,
+        "or_ci": [
+          0.654,
+          1.781
+        ]
+      },
+      "dark": {
+        "review_multiplier": 1.627,
+        "mult_ci": [
+          1.001,
+          2.645
+        ],
+        "p": 0.0494,
+        "hit_odds_ratio": 1.98,
+        "or_ci": [
+          1.007,
+          3.89
+        ]
+      },
+      "earnest": {
+        "review_multiplier": 1.307,
+        "mult_ci": [
+          0.836,
+          2.044
+        ],
+        "p": 0.2401,
+        "hit_odds_ratio": 1.193,
+        "or_ci": [
+          0.682,
+          2.086
+        ]
+      }
+    },
+    "trend": {
+      "2018.0": {
+        "cozy": 0.378,
+        "dark": 0.032,
+        "earnest": 0.08,
+        "humorous": 0.287,
+        "neutral": 0.223,
+        "surreal": 0.0
+      },
+      "2019.0": {
+        "cozy": 0.029,
+        "dark": 0.014,
+        "earnest": 0.27,
+        "humorous": 0.372,
+        "neutral": 0.3,
+        "surreal": 0.014
+      },
+      "2020.0": {
+        "cozy": 0.054,
+        "dark": 0.093,
+        "earnest": 0.013,
+        "humorous": 0.308,
+        "neutral": 0.505,
+        "surreal": 0.027
+      },
+      "2021.0": {
+        "cozy": 0.088,
+        "dark": 0.041,
+        "earnest": 0.094,
+        "humorous": 0.288,
+        "neutral": 0.463,
+        "surreal": 0.027
+      },
+      "2022.0": {
+        "cozy": 0.236,
+        "dark": 0.028,
+        "earnest": 0.105,
+        "humorous": 0.384,
+        "neutral": 0.22,
+        "surreal": 0.028
+      },
+      "2023.0": {
+        "cozy": 0.146,
+        "dark": 0.056,
+        "earnest": 0.11,
+        "humorous": 0.291,
+        "neutral": 0.361,
+        "surreal": 0.036
+      },
+      "2024.0": {
+        "cozy": 0.172,
+        "dark": 0.042,
+        "earnest": 0.065,
+        "humorous": 0.371,
+        "neutral": 0.316,
+        "surreal": 0.034
+      },
+      "2025.0": {
+        "cozy": 0.289,
+        "dark": 0.056,
+        "earnest": 0.086,
+        "humorous": 0.24,
+        "neutral": 0.287,
+        "surreal": 0.042
+      },
+      "2026.0": {
+        "cozy": 0.26,
+        "dark": 0.078,
+        "earnest": 0.101,
+        "humorous": 0.263,
+        "neutral": 0.261,
+        "surreal": 0.036
+      }
+    }
+  },
+  "tag_based_check": {
+    "n": 6790,
+    "tone_humor_flag": {
+      "share": 0.2345,
+      "hit_rate_on": 0.0861,
+      "hit_rate_off": 0.0752,
+      "hit_diff_ci": [
+        -0.0045,
+        0.0261
+      ],
+      "mean_success_on": 0.189,
+      "mean_success_off": 0.008
+    },
+    "tone_surreal_flag": {
+      "share": 0.0969,
+      "hit_rate_on": 0.0897,
+      "hit_rate_off": 0.0765,
+      "hit_diff_ci": [
+        -0.0078,
+        0.0368
+      ],
+      "mean_success_on": 0.162,
+      "mean_success_off": 0.038
+    }
+  }
+}

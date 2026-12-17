@@ -1,0 +1,31 @@
+rank,appid,name,release_year,total_reviews,pct_positive,price_usd,is_free,genre_fit,theme,tone,art_style,tier
+1,3419430,Bongo Cat,2025.0,119537,96.0,0.0,1,core,nature_animals,cozy,cartoon_2d,breakout
+2,2923300,Banana,2024.0,97426,81.0,0.0,1,core,internet_meme,humorous,cartoon_2d,breakout
+3,1454400,Cookie Clicker,2021.0,89658,96.0,4.99,0,core,food_cooking,humorous,cartoon_2d,breakout
+4,3678970,TBH: Task Bar Hero,2026.0,63209,61.0,0.0,1,core,fantasy,cozy,pixel,breakout
+5,363970,Clicker Heroes,2015.0,62244,89.0,0.0,1,core,fantasy,humorous,cartoon_2d,breakout
+6,346900,AdVenture Capitalist,2015.0,61143,86.0,0.0,1,core,business_money,humorous,cartoon_2d,breakout
+7,438040,Shakes and Fidget,2016.0,36990,92.0,0.0,1,partial,fantasy,humorous,cartoon_2d,breakout
+8,751780,Forager,2019.0,35775,89.0,19.99,0,partial,fantasy,humorous,pixel,breakout
+9,1476970,IdleOn - The Incremental MMO,2025.0,30555,77.0,0.0,1,core,fantasy,humorous,cartoon_2d,breakout
+10,977400,Cell to Singularity - Evolution Never Ends,2021.0,29120,89.0,0.0,1,core,cosmic_science,earnest,3d,breakout
+11,459820,Crush Crush,2016.0,28756,88.0,0.0,1,core,fanservice,humorous,anime,breakout
+12,1468260,Leaf Blower Revolution - Idle Game,2020.0,26624,94.0,0.0,1,core,nature_animals,humorous,pixel,breakout
+13,3948120,Scritchy Scratchy,2026.0,22119,94.0,6.99,0,core,business_money,humorous,cartoon_2d,breakout
+14,5335510,Moon Sweepers,2026.0,18942,82.0,8.99,0,core,scifi_space,humorous,3d,breakout
+15,1397920,Mr.Mine,2020.0,18792,91.0,0.0,1,core,other,humorous,cartoon_2d,breakout
+16,3862670,Shelldiver,2025.0,18218,98.0,4.99,0,core,nature_animals,cozy,cartoon_2d,breakout
+17,1258080,Shop Titans,2020.0,18154,77.0,0.0,1,core,fantasy,humorous,cartoon_2d,breakout
+18,4421010,Bills Must Be Paid,2026.0,15817,96.0,6.99,0,core,business_money,humorous,cartoon_2d,breakout
+19,627690,Idle Champions of the Forgotten Realms,2020.0,15185,76.0,0.0,1,core,fantasy,earnest,painterly,breakout
+20,1267910,Melvor Idle,2021.0,14866,89.0,9.99,0,core,fantasy,neutral,minimalist_ui,breakout
+21,1318690,shapez,2020.0,14473,96.0,9.99,0,partial,abstract,neutral,minimalist_ui,breakout
+22,383080,Sakura Clicker,2015.0,14283,83.0,0.0,1,core,fanservice,humorous,anime,breakout
+23,2666510,Rusty's Retirement,2024.0,14013,96.0,6.99,0,core,nature_animals,cozy,pixel,breakout
+24,3107330,Nodebuster,2024.0,14011,97.0,2.99,0,core,abstract,neutral,minimalist_ui,breakout
+25,2763740,Revolution Idle,2025.0,13349,86.0,0.0,1,core,abstract,neutral,minimalist_ui,breakout
+26,1147690,NGU IDLE,2019.0,13119,95.0,0.0,1,core,internet_meme,humorous,minimalist_ui,breakout
+27,1333350,Angel Legion,2020.0,11349,80.0,0.0,1,core,fanservice,neutral,3d,breakout
+28,1353300,Idle Slayer,2020.0,11242,84.0,0.0,1,core,fantasy,humorous,pixel,breakout
+29,2060160,The Farmer Was Replaced,2025.0,10170,95.0,9.99,0,core,nature_animals,neutral,cartoon_2d,breakout
+30,1891700,Tap Ninja - Idle game,2022.0,10044,85.0,0.0,1,core,history_myth,humorous,pixel,breakout

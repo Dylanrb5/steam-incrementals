@@ -1,0 +1,53 @@
+,permutation_importance
+price_free,0.2718
+log_languages,0.1868
+price_5_to_10,0.0638
+tag_Pixel Graphics,0.0323
+core_fit,0.0289
+price_10_to_20,0.0212
+tag_Simulation,0.019
+tag_Free to Play,0.018
+release_year_c,0.0144
+fanservice_flag,0.012
+tag_Point & Click,0.0116
+tag_Relaxing,0.0115
+has_demo,0.0082
+tag_RPG,0.0082
+art_anime,0.007
+tag_Cute,0.0065
+tag_Casual,0.0059
+tag_Management,0.005
+theme_everyday_life,0.0048
+tag_Strategy,0.0048
+desktop_idler,0.0047
+theme_abstract,0.0039
+theme_internet_meme,0.0037
+tag_Colorful,0.0027
+tone_humorous,0.0022
+art_cartoon_2d,0.0013
+tone_surreal,0.001
+tag_Singleplayer,0.0008
+theme_scifi_space,0.0005
+tag_Resource Management,0.0001
+theme_cosmic_science,0.0001
+theme_fanservice,0.0
+art_mixed_other,0.0
+theme_other,0.0
+price_20_plus,0.0
+steam_item_farm,-0.0001
+theme_nature_animals,-0.0002
+tone_cozy,-0.0005
+art_realistic,-0.0006
+theme_food_cooking,-0.0007
+theme_business_money,-0.0007
+art_3d,-0.0008
+text_based,-0.0009
+tone_dark,-0.001
+tone_earnest,-0.0011
+theme_horror_occult,-0.0011
+theme_history_myth,-0.0011
+art_painterly,-0.0011
+tag_Indie,-0.0012
+art_pixel,-0.0018
+early_access,-0.0019
+tag_2D,-0.0029

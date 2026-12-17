@@ -1,0 +1,7 @@
+tone,n_labeled,est_games,successes,raw_rate,post_rate,post_lo90,post_hi90,lift,beats_average_90,trails_average_90,recent_releases_est,recent_share,crowding,opportunity,small_n
+surreal,58,112.5536,15.0,0.1333,0.1231,0.0994,0.1485,1.0554,False,False,149.4172,0.0368,0.2069,2.1109,False
+dark,80,150.1404,22.0,0.1465,0.1277,0.1044,0.1525,1.0947,False,False,297.4543,0.0733,0.4119,1.7056,False
+earnest,138,262.694,33.0,0.1256,0.1223,0.1016,0.1444,1.0489,False,False,396.0079,0.0976,0.5484,1.4165,False
+humorous,470,883.049,124.0,0.1404,0.1344,0.1189,0.1506,1.1525,True,False,1048.2636,0.2583,1.4516,0.9565,False
+cozy,341,683.9086,77.0,0.1126,0.1152,0.0994,0.1318,0.9877,False,False,1078.5404,0.2657,1.4935,0.8082,False
+neutral,446,960.3629,85.0,0.0885,0.0972,0.0842,0.1109,0.8339,False,True,1089.094,0.2683,1.5082,0.679,False

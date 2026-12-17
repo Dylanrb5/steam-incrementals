@@ -1,0 +1,7 @@
+tone,n_labeled,est_games,ess,median_success,mean_success,rate_50plus,hit_rate,hits,best_example,best_example_reviews,small_n
+cozy,341,683.9086,197.9374,0.3766,0.5905,0.3699,0.1126,77,Bongo Cat,119537,False
+dark,80,150.1404,45.6692,0.4899,0.7489,0.4129,0.1465,22,Ravenous Devils,9634,False
+earnest,138,262.694,79.0216,0.2393,0.6862,0.4035,0.1256,33,Cell to Singularity - Evolution Never Ends,29120,False
+humorous,470,883.049,268.3679,0.3377,0.5634,0.4122,0.1404,124,Banana,97426,False
+neutral,446,960.3629,265.1011,0.1335,0.2833,0.327,0.0885,85,Melvor Idle,14866,False
+surreal,58,112.5536,33.3653,-0.0671,0.2821,0.3909,0.1333,15,Berry Bury Berry,9921,False

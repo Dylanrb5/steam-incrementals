@@ -1,0 +1,69 @@
+theme,tone,n_labeled,est_games,ess,median_success,mean_success,rate_50plus,hit_rate,hits,best_example,best_example_reviews,small_n
+abstract,cozy,9,12.8967,5.2013,0.9376,0.7208,0.6203,0.0,0,PegIdle,455,False
+abstract,dark,2,2.0,2.0,1.4771,1.5737,1.0,0.0,0,dig,113,True
+abstract,humorous,19,30.6901,10.7114,0.3492,0.7257,0.5213,0.0978,3,Unfair Flips,2789,False
+abstract,neutral,81,178.4172,48.567,0.05,0.3823,0.3139,0.0841,15,shapez,14473,False
+abstract,surreal,14,41.2768,9.7446,-0.7629,-0.4507,0.1696,0.0485,2,Sixty Four,1621,False
+business_money,cozy,8,15.7934,4.6229,-0.6405,0.1639,0.3799,0.0633,1,Gamblers Table,3469,False
+business_money,dark,9,20.6901,5.4929,-0.0671,0.5193,0.29,0.0,0,Drugs and Crime Idle,297,False
+business_money,humorous,41,83.8636,23.9422,-0.6549,0.1353,0.3577,0.1669,14,AdVenture Capitalist,61143,False
+business_money,neutral,47,93.7603,27.2394,0.354,0.3533,0.3733,0.064,6,Scratch Inc.,2352,False
+cosmic_science,cozy,3,3.0,3.0,2.2521,2.3104,1.0,0.0,0,Heliopedia,203,True
+cosmic_science,earnest,3,6.8967,1.831,0.7412,1.8248,0.29,0.145,1,Cell to Singularity - Evolution Never Ends,29120,True
+cosmic_science,humorous,9,12.8967,5.2013,1.7528,2.155,0.6203,0.2326,3,Antimatter Dimensions,4739,False
+cosmic_science,neutral,10,21.6901,5.9603,-1.0505,0.164,0.3227,0.1383,3,A Game About Feeding A Black Hole,3864,False
+cosmic_science,surreal,1,1.0,1.0,4.2324,4.2324,1.0,1.0,1,Black Hole Fishing,662,True
+everyday_life,cozy,25,48.3801,14.3716,0.4437,0.4683,0.3927,0.062,3,My Little Life,1059,False
+everyday_life,dark,2,9.7934,2.0,-1.7437,-1.0176,0.0,0.0,0,VONA / She,14,True
+everyday_life,earnest,1,4.8967,1.0,-1.7437,-1.7437,0.0,0.0,0,Automatic Language Learning,2,True
+everyday_life,humorous,15,26.6901,8.4873,-1.1658,0.0002,0.4496,0.1124,3,Instruction,690,False
+everyday_life,neutral,16,35.4834,9.6195,-1.901,-1.0299,0.31,0.0845,3,Factory Town Idle,1256,False
+everyday_life,surreal,7,14.7934,4.1326,-1.456,-0.6729,0.338,0.0676,1,Fill Up The Hole,1189,False
+fanservice,cozy,8,19.6901,5.0395,0.6786,0.8567,0.2539,0.0508,1,I got a millenary cat,697,False
+fanservice,dark,5,5.0,5.0,2.1934,2.7225,1.0,0.4,2,挂姬恶魔 IDLE DEVILS,1231,False
+fanservice,earnest,2,2.0,2.0,1.9277,2.4545,1.0,0.0,0,👑Idle Calibur：Zero💕（选王之剑：零）,449,True
+fanservice,humorous,50,57.7934,34.8087,2.2475,2.0855,0.8305,0.2422,14,Crush Crush,28756,False
+fanservice,neutral,63,148.7272,38.9086,-0.2328,0.2584,0.2757,0.0605,9,Angel Legion,11349,False
+fanservice,surreal,1,4.8967,1.0,0.6801,0.6801,0.0,0.0,0,Abdomen Expansion,18,True
+fantasy,cozy,60,106.7603,33.9491,0.7314,1.2463,0.4496,0.1967,21,TBH: Task Bar Hero,63209,False
+fantasy,dark,26,45.4834,14.6836,0.9863,1.165,0.4617,0.1539,7,Grim Clicker,2911,False
+fantasy,earnest,57,99.8636,32.1957,0.2393,1.1152,0.4606,0.1702,17,Idle Champions of the Forgotten Realms,15185,False
+fantasy,humorous,94,195.3139,55.173,0.5175,0.5622,0.3482,0.1434,28,Clicker Heroes,62244,False
+fantasy,neutral,94,183.6238,54.1664,0.7802,0.4188,0.3867,0.0926,17,Melvor Idle,14866,False
+fantasy,surreal,1,1.0,1.0,5.2329,5.2329,1.0,1.0,1,THE LONGING,7067,True
+food_cooking,cozy,17,28.6901,9.5787,-0.1849,1.0533,0.488,0.1394,4,Chef Knight,3122,False
+food_cooking,dark,1,4.8967,1.0,-0.8781,-0.8781,0.0,0.0,0,Infinite Food Factory,3,True
+food_cooking,humorous,41,64.3801,23.1727,0.3377,0.6737,0.5436,0.1553,10,Cookie Clicker,89658,False
+food_cooking,neutral,21,28.7934,12.3823,1.5354,0.8951,0.6599,0.0695,2,Tapple - Idle Clicker,784,False
+food_cooking,surreal,4,7.8967,2.3115,-3.128,-1.2217,0.3799,0.0,0,My Name is Mayo 3,222,True
+history_myth,cozy,13,24.6901,7.4402,-0.6549,-0.3657,0.405,0.081,2,My Little Farmies,691,False
+history_myth,dark,5,8.8967,2.8291,-1.8387,-0.2385,0.4496,0.1124,1,Wild Growth,538,False
+history_myth,earnest,58,100.8636,32.7381,0.3747,0.7153,0.466,0.1289,13,再刷一把 PlayAgain,4418,False
+history_myth,humorous,23,42.4834,13.0892,0.0382,0.5174,0.4237,0.1412,6,Tap Ninja - Idle game,10044,False
+history_myth,neutral,19,46.2768,11.9079,-0.2773,-0.2749,0.2593,0.108,5,Digseum,8153,False
+horror_occult,cozy,4,11.7934,2.7842,0.6447,0.4602,0.1696,0.0848,1,Voodoo Garden,767,True
+horror_occult,dark,22,29.7934,13.0622,2.0742,1.3579,0.6713,0.3356,10,Ravenous Devils,9634,False
+horror_occult,earnest,2,5.8967,1.3921,-0.5631,-0.1116,0.1696,0.0,0,Bomb Vehicle Idle Clicker,139,True
+horror_occult,humorous,7,14.7934,4.1326,-1.4566,-0.1737,0.338,0.2704,4,Zombidle : REMONSTERED,1802,False
+horror_occult,neutral,5,16.6901,3.7677,-0.42,-0.2,0.1198,0.0,0,Idle TD: Heroes vs Zombies,166,False
+horror_occult,surreal,5,8.8967,2.8291,-1.5712,0.5118,0.4496,0.2248,2,CLICKOLDING,1688,False
+internet_meme,cozy,2,9.7934,2.0,-2.1492,-1.0095,0.0,0.0,0,konchi,25,True
+internet_meme,humorous,86,163.9338,49.2608,0.4829,0.6082,0.4026,0.1098,18,Banana,97426,False
+internet_meme,neutral,11,18.7934,6.2012,0.9863,0.919,0.4789,0.1064,2,Achievement Clicker 2019,768,False
+internet_meme,surreal,15,18.8967,9.4025,1.3163,1.5894,0.7409,0.1588,3,Duck Simulator 2,2860,False
+nature_animals,cozy,179,369.9377,104.8769,0.2932,0.5128,0.3514,0.1162,43,Bongo Cat,119537,False
+nature_animals,earnest,2,2.0,2.0,1.1486,1.4245,1.0,0.0,0,Ant Keeping Simulator,124,True
+nature_animals,humorous,59,136.9338,36.1601,-0.1342,0.1516,0.2848,0.0949,13,Leaf Blower Revolution - Idle Game,26624,False
+nature_animals,neutral,15,34.4834,9.1549,0.2732,0.3009,0.29,0.116,4,The Farmer Was Replaced,10170,False
+nature_animals,surreal,8,8.0,8.0,3.3418,3.2599,1.0,0.625,5,Berry Bury Berry,9921,False
+other,cozy,2,5.8967,1.3921,-0.8964,-0.5513,0.1696,0.0,0,TrainClicker Idle Evolution,66,True
+other,dark,1,1.0,1.0,2.2139,2.2139,1.0,0.0,0,One More 6ix,156,True
+other,earnest,2,9.7934,2.0,-0.4726,-0.3379,0.0,0.0,0,BLADE.EXE,13,True
+other,humorous,4,7.8967,2.3115,-2.2644,0.0654,0.3799,0.2533,2,Mr.Mine,18792,True
+other,neutral,12,27.5868,7.3239,-0.0091,0.2682,0.29,0.0725,2,Split or Steal,1197,False
+scifi_space,cozy,11,26.5868,6.8687,-0.4595,0.3495,0.2633,0.0376,1,Milky Way Idle,2486,False
+scifi_space,dark,7,22.5868,5.1578,0.1021,0.2511,0.1328,0.0885,2,FACEMINER,1719,False
+scifi_space,earnest,11,30.4834,7.3815,-0.6017,-0.3643,0.1968,0.0656,2,The Last Cat in the Universe,1428,False
+scifi_space,humorous,22,45.3801,12.8818,-0.3185,0.4839,0.3526,0.1322,6,Astro Prospector,3328,False
+scifi_space,neutral,52,126.0371,32.5137,-0.4726,0.3462,0.2618,0.1349,17,Upload Labs,9168,False
+scifi_space,surreal,2,5.8967,1.3921,-1.0505,-0.5932,0.1696,0.0,0,NetDive,88,True
